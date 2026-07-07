@@ -20,6 +20,37 @@
         </nav>
     </header>
 
+    
+    <header class="hero-section">
+    <div class="hero-content">
+        
+        <!-- FORM MAILING LIST DI BAGIAN AWAL -->
+        <form id="mailingListForm" class="mailing-form">
+        <div class="input-group">
+            <input type="text" id="nama" placeholder="Nama Lengkap" required minlength="3">
+        </div>
+
+        <div class="input-group">
+            <input type="email" id="email" placeholder="Alamat Email" required>
+        </div>
+
+        <div class="input-group">
+            <select id="interest" required>
+                <option value="">-- Mau Update Apa? --</option>
+                <option value="rilisan">Rilisan Baru (New Drops)</option>
+                <option value="wishlist">Diskon Wishlist</option>
+                <option value="all">Semua Info Terupdate</option>
+            </select>
+        </div>
+
+        <!-- Sekarang button dibungkus input-group agar posisinya sejajar lurus -->
+        <div class="input-group">
+            <button type="submit" class="btn-submit">Join List</button>
+        </div>
+        </form>
+    </div>
+    </header>
+
     <!-- Hero -->
     <section id="home" class="hero">
         <h2>
@@ -121,6 +152,8 @@
     <footer>
         <p>© Third Impact</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

@@ -205,3 +205,64 @@ footer{
 .contact-info h3{
     margin-top:20px;
 }
+
+/* Styling Hero Section di Bagian Awal */
+.hero-section {
+  background-color: transparent; /* Bikin background hitam pekatnya hilang/transparan */
+  padding: 40px 20px;
+  text-align: center;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Memastikan pembungkus form ada di tengah */
+}
+
+/* Styling Form agar Berjejer Rapi di Tengah Pas */
+.mailing-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Membuat semua item di dalam form rata tengah */
+  align-items: center;    /* Membuat input dan button sejajar tinggi tengahnya */
+  gap: 15px;              /* Jarak antar elemen */
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Bungkus Input & Select */
+.input-group {
+  display: inline-block;
+}
+
+.input-group input, 
+.input-group select {
+  padding: 12px 20px;
+  border: 1px solid #121212; /* Border tipis hitam biar kontras dengan bg putih */
+  background-color: rgba(255, 255, 255, 0.9); /* Putih semi transparan biar teks ketikan kelihatan jelas */
+  color: #121212; /* Warna teks ketikan jadi hitam */
+  border-radius: 4px;
+  font-size: 1rem;
+  min-width: 220px;
+}
+
+.input-group input:focus, 
+.input-group select:focus {
+  outline: none;
+  border-color: #777; /* Efek highlight saat diklik */
+}
+
+/* Tombol Submit Minimalis Aesthetic */
+.btn-submit {
+  padding: 12px 25px;
+  background-color: #121212; /* Tombol warna hitam solid biar kontras */
+  color: #ffffff;            /* Teks tombol warna putih */
+  border: 1px solid #121212;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #333333;
+  border-color: #333333;
+}
